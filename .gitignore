@@ -1,0 +1,10 @@
+.DS_Store
+settings.json
+.claude/
+**/.venv/
+__pycache__/
+# third-party skills, credited in README
+skills/shadcn-ui/
+skills/excalidraw/
+skills/taste-skill/
+skills/no-ai-slop/
